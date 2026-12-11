@@ -14,5 +14,7 @@ project_WGA/
 debug_plot_*
 local/
 segmentation_workflows/
+*.zarr/
+*.zarr
 
 
